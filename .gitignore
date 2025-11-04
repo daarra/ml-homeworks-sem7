@@ -1,0 +1,104 @@
+# Byte-compiled / optimized / compiled Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# General transient files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-workspace
+*.sublime-project
+
+# Virtual environments
+.env
+.env.*
+*.env
+.venv/
+**/.venv/
+venv/
+**/venv/
+env/
+**/env/
+.pyenv/
+**/.pyenv/
+
+# Packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+wheelhouse/
+
+# Tooling caches and reports
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.nox/
+.tox/
+.cache/
+.coverage
+coverage.xml
+coverage/
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# OS-specific clutter
+.DS_Store
+**/.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Project datasets
+**/data/raw/
+**/data/processed/
+**/data/interim/
+**/data/external/
+**/datasets/
+**/cache/
+**/tmp/
+**/temp/
+
+# Training outputs and artifacts
+**/artifacts/
+**/experiments/artifacts/
+**/outputs/
+**/logs/
+**/runs/
+**/wandb/
+**/mlruns/
+**/tensorboard/
+**/lightning_logs/
+**/checkpoints/
+**/summaries/
+
+# Model weights and large binaries
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+*.weights
+*.h5
+*.hdf5
+*.joblib
+*.pkl
+*.sav
+*.npy
+*.npz
+*.pickle
